@@ -1,0 +1,6 @@
+{
+  "name": "Sítio Peniel",
+  "description": "Alugue o Sítio Peniel em Nova Iguaçu (Tinguá), RJ! Espaço perfeito para festas, casamentos, aniversários e eventos. Piscina, áreas verdes, fácil acesso. Peça seu orçamento agora!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
